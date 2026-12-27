@@ -51,10 +51,10 @@ def seed_judge_accounts(cursor: sqlite3.Cursor) -> None:
   pwd = hash_password("demo123")
 
   # Account 1: Aarav Sharma (Full Hostel + Allowance + Exam Fee — ₹10,000 budget, ₹1,500 min bal)
-  if not cursor.execute("SELECT user_id FROM users WHERE email = 'aarav@gmail.com'").fetchone():
+  if not cursor.execute("SELECT user_id FROM users WHERE email = 'aarav@example.test'").fetchone():
     cursor.execute(
       "INSERT INTO users (name, email, phone, password_hash, college, monthly_budget, min_balance_required) VALUES (?, ?, ?, ?, ?, ?, ?)",
-      ("Aarav Sharma", "aarav@gmail.com", "+91 9876543210", pwd, "NIE Mysuru", 10000.0, 1500.0),
+      ("Aarav Sharma", "aarav@example.test", "+91 9876543210", pwd, "NIE Mysuru", 10000.0, 1500.0),
     )
     u1 = cursor.lastrowid
     cursor.executemany(
@@ -76,10 +76,10 @@ def seed_judge_accounts(cursor: sqlite3.Cursor) -> None:
     )
 
   # Account 2: Rohan Verma (Parents pay hostel/college fees; tracks ₹3,000 pocket budget & ₹1,000 min bal)
-  if not cursor.execute("SELECT user_id FROM users WHERE email = 'rohan@gmail.com'").fetchone():
+  if not cursor.execute("SELECT user_id FROM users WHERE email = 'rohan@example.test'").fetchone():
     cursor.execute(
       "INSERT INTO users (name, email, phone, password_hash, college, monthly_budget, min_balance_required) VALUES (?, ?, ?, ?, ?, ?, ?)",
-      ("Rohan Verma", "rohan@gmail.com", "+91 9123456780", pwd, "SJCE Mysuru", 3000.0, 1000.0),
+      ("Rohan Verma", "rohan@example.test", "+91 9123456780", pwd, "SJCE Mysuru", 3000.0, 1000.0),
     )
     u2 = cursor.lastrowid
     cursor.executemany(
@@ -101,10 +101,10 @@ def seed_judge_accounts(cursor: sqlite3.Cursor) -> None:
     )
 
   # Account 3: Kabir Nair (₹3,000 budget, ₹500 min bal — Tight exam fee shortfall where parents haven't sent extra yet)
-  if not cursor.execute("SELECT user_id FROM users WHERE email = 'kabir@gmail.com'").fetchone():
+  if not cursor.execute("SELECT user_id FROM users WHERE email = 'kabir@example.test'").fetchone():
     cursor.execute(
       "INSERT INTO users (name, email, phone, password_hash, college, monthly_budget, min_balance_required) VALUES (?, ?, ?, ?, ?, ?, ?)",
-      ("Kabir Nair", "kabir@gmail.com", "+91 9988776655", pwd, "VVCE Mysuru", 3000.0, 500.0),
+      ("Kabir Nair", "kabir@example.test", "+91 9988776655", pwd, "VVCE Mysuru", 3000.0, 500.0),
     )
     u3 = cursor.lastrowid
     cursor.executemany(
@@ -122,10 +122,10 @@ def seed_judge_accounts(cursor: sqlite3.Cursor) -> None:
     )
 
   # Account 4: Vikram Rao (₹2,000 budget, ₹500 min bal — Day-scholar commuter, zero hostel rent)
-  if not cursor.execute("SELECT user_id FROM users WHERE email = 'vikram@gmail.com'").fetchone():
+  if not cursor.execute("SELECT user_id FROM users WHERE email = 'vikram@example.test'").fetchone():
     cursor.execute(
       "INSERT INTO users (name, email, phone, password_hash, college, monthly_budget, min_balance_required) VALUES (?, ?, ?, ?, ?, ?, ?)",
-      ("Vikram Rao", "vikram@gmail.com", "+91 9012345678", pwd, "MIT Manipal", 2000.0, 500.0),
+      ("Vikram Rao", "vikram@example.test", "+91 9012345678", pwd, "MIT Manipal", 2000.0, 500.0),
     )
     u4 = cursor.lastrowid
     cursor.executemany(
@@ -143,10 +143,10 @@ def seed_judge_accounts(cursor: sqlite3.Cursor) -> None:
     )
 
   # Account 5: Ananya Kulkarni (COMPLETELY BLANK ACCOUNT — Ready for live manual data entry in front of judges!)
-  if not cursor.execute("SELECT user_id FROM users WHERE email = 'ananya@gmail.com'").fetchone():
+  if not cursor.execute("SELECT user_id FROM users WHERE email = 'ananya@example.test'").fetchone():
     cursor.execute(
       "INSERT INTO users (name, email, phone, password_hash, college, monthly_budget, min_balance_required) VALUES (?, ?, ?, ?, ?, ?, ?)",
-      ("Ananya Kulkarni", "ananya@gmail.com", "+91 9845012345", pwd, "JSS Science & Technology University, Mysuru", 0.0, 0.0),
+      ("Ananya Kulkarni", "ananya@example.test", "+91 9845012345", pwd, "JSS Science & Technology University, Mysuru", 0.0, 0.0),
     )
 
 

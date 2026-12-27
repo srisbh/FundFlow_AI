@@ -19,8 +19,8 @@ COUNTRY_CODES = [
 ]
 
 JUDGE_ACCOUNTS = {
-    "Rohan Verma — Demo Account": "rohan@gmail.com",
-    "Ananya Kulkarni — Blank Demo Account": "ananya@gmail.com",
+    "Rohan Verma — Demo Account": "rohan@example.test",
+    "Ananya Kulkarni — Blank Demo Account": "ananya@example.test",
 }
 
 if "user_id" not in st.session_state or st.session_state["user_id"] is None:
@@ -55,7 +55,7 @@ if "user_id" not in st.session_state or st.session_state["user_id"] is None:
             with tab_login:
                 login_id = st.text_input(
                     "Email Address or Phone Number",
-                    placeholder="e.g., rohan@gmail.com or +91 9876543210",
+                    placeholder="e.g., rohan@example.test or +91 9876543210",
                     key="login_identifier",
                 )
                 login_pwd = st.text_input(
@@ -89,7 +89,7 @@ if "user_id" not in st.session_state or st.session_state["user_id"] is None:
 
             with tab_signup:
                 s_name = st.text_input("Full Name *", placeholder="e.g., Priya Menon", key="reg_name")
-                s_email = st.text_input("Personal Email Address *", placeholder="e.g., name@gmail.com", key="reg_email")
+                s_email = st.text_input("Personal Email Address *", placeholder="e.g., name@example.test", key="reg_email")
                 cc_col, ph_col = st.columns([1.2, 2])
                 selected_cc = cc_col.selectbox("Country Code", COUNTRY_CODES, index=0, key="reg_cc")
                 s_phone_num = ph_col.text_input("Phone Number (Optional)", placeholder="e.g., 9876543210", key="reg_phone")
