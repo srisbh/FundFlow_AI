@@ -226,3 +226,39 @@ input[role="combobox"],
   fill: #31558F !important;
   color: #31558F !important;
 }
+/* Calendar popup: readable in both light and dark themes */
+[data-testid="stDateInputCalendar"] {
+  color: var(--text-main) !important;
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border) !important;
+}
+
+[data-testid="stDateInputCalendar"] header button,
+[data-testid="stDateInputCalendar"] button[aria-haspopup="listbox"],
+[data-testid="stDateInputCalendar"] [role="grid"] button {
+  color: var(--text-main) !important;
+  -webkit-text-fill-color: var(--text-main) !important;
+}
+
+[data-testid="stDateInputCalendar"] button svg {
+  color: var(--text-main) !important;
+  fill: currentColor !important;
+}
+
+[data-testid="stDateInputCalendar"] th {
+  color: var(--text-muted) !important;
+}
+
+/* Keep the chosen date readable on its blue background */
+[data-testid="stDateInputCalendar"] button[aria-pressed="true"],
+[data-testid="stDateInputCalendar"] button[aria-selected="true"],
+[data-testid="stDateInputCalendar"] [aria-selected="true"] button {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
+
+[data-testid="stDateInputCalendar"] button:disabled {
+  color: var(--text-muted) !important;
+  -webkit-text-fill-color: var(--text-muted) !important;
+  opacity: 0.8;
+}
