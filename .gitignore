@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Local account data and preserved copies
+database/finance.db
+backups/
+_audit_backup_*/
+_audit_runtime_ui_*/
+runtime/
+
+# Editor and OS clutter
+.vscode/*.log
+.DS_Store
+Thumbs.db
+docs/
